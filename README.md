@@ -40,8 +40,8 @@ Proje veritabanı yerine dosya tabanlı JSON depolama kullanır (ek kurulum gere
 
 Yalnızca bu ödev/proje için oluşturulmuş yerel deneme hesabı:
 - **Giriş Sayfası:** `http://localhost/kotu-ozet/giris.php`
-- **Kullanıcı Adı:** `admin`
-- **Şifre:** `BURAYA_DENEME_SIFRENI_YAZ`
+- **Kullanıcı Adı:** `editor`
+- **Şifre:** `ozet2026`
 
 ## `localStorage` ile Saklanan Tercihler
 
