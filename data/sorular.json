@@ -1,0 +1,302 @@
+[
+    {
+        "id": "oyun_1001",
+        "oyun_adi": "Super Mario Bros.",
+        "kotu_ozet": "İtalyan bir tesisatçı mantar yiyerek büyüyor ve kaplumbağaların üstüne zıplayıp başka bir kaledeki prensesi arıyor.",
+        "platform": "Nintendo",
+        "cikis_yili": 1985,
+        "tur": "Platform",
+        "yapimci": "Nintendo",
+        "emojiler": ["🍄", "🐢", "🏰", "👸"]
+    },
+    {
+        "id": "oyun_1002",
+        "oyun_adi": "Stardew Valley",
+        "kotu_ozet": "Kurumsal hayattan kaçıp dedenin bıraktığı tarlada gece 2'de bayılana kadar yaban havucu suluyorsun.",
+        "platform": "Steam",
+        "cikis_yili": 2016,
+        "tur": "Simülasyon / RPG",
+        "yapimci": "ConcernedApe",
+        "emojiler": ["🌾", "💧", "🐔", "💤"]
+    },
+    {
+        "id": "oyun_1003",
+        "oyun_adi": "The Legend of Zelda: Breath of the Wild",
+        "kotu_ozet": "100 yıl uyuduktan sonra uyanıp dünyayı kurtarmak yerine tırmanarak elma pişiriyor ve 3 vuruşta kırılan sopalar topluyorsun.",
+        "platform": "Nintendo",
+        "cikis_yili": 2017,
+        "tur": "Aksiyon / Macera",
+        "yapimci": "Nintendo",
+        "emojiler": ["🍎", "⛰️", "🛡️", "⚔️"]
+    },
+    {
+        "id": "oyun_1004",
+        "oyun_adi": "Minecraft",
+        "kotu_ozet": "Çıplak elle ağaç yumruklayıp gece patlayan yeşil turşulardan saklanmak için topraktan ev yapıyorsun.",
+        "platform": "Xbox",
+        "cikis_yili": 2011,
+        "tur": "Hayatta Kalma / Sandbox",
+        "yapimci": "Mojang Studios",
+        "emojiler": ["🌳", "⛏️", "💚", "💥"]
+    },
+    {
+        "id": "oyun_1005",
+        "oyun_adi": "God of War",
+        "kotu_ozet": "Öfkeli ve kel bir baba, oğluna sürekli 'evlat' diye seslenerek baltasıyla mitolojik yaratıkları doğrayıp dağa çıkmaya çalışıyor.",
+        "platform": "PlayStation",
+        "cikis_yili": 2018,
+        "tur": "Aksiyon / Macera",
+        "yapimci": "Santa Monica Studio",
+        "emojiler": ["😡", "👦", "❄️", "⚔️"]
+    },
+    {
+        "id": "oyun_1006",
+        "oyun_adi": "Fortnite",
+        "kotu_ozet": "Uçan bir okul otobüsünden atlayıp mermi yediğin anda saniyeler içinde 5 katlı apartman inşa ediyorsun.",
+        "platform": "Epic",
+        "cikis_yili": 2017,
+        "tur": "Battle Royale",
+        "yapimci": "Epic Games",
+        "emojiler": ["🚌", "🏝️", "🔨", "🔫"]
+    },
+    {
+        "id": "oyun_1007",
+        "oyun_adi": "Among Us",
+        "kotu_ozet": "Fasulyeye benzeyen uzaylılarla kabloları tamir etmeye çalışırken en yakın arkadaşlarını uzay boşluğuna fırlatıyorsun.",
+        "platform": "Mobil",
+        "cikis_yili": 2018,
+        "tur": "Sosyal Çıkarım",
+        "yapimci": "Innersloth",
+        "emojiler": ["🚀", "👾", "🔪", "🚨"]
+    },
+    {
+        "id": "oyun_1008",
+        "oyun_adi": "Portal 2",
+        "kotu_ozet": "Alaycı bir yapay zekânın hakaretlerini dinleyerek duvardan duvara delik açıp küp taşıyorsun.",
+        "platform": "Steam",
+        "cikis_yili": 2011,
+        "tur": "Bulmaca",
+        "yapimci": "Valve",
+        "emojiler": ["📦", "🤖", "🎂", "🌀"]
+    },
+    {
+        "id": "oyun_1009",
+        "oyun_adi": "Animal Crossing: New Horizons",
+        "kotu_ozet": "Konuşan bir rakuna olan devasa ev borcunu ödemek için ıssız adada kelebek yakalayıp ot yoluyorsun.",
+        "platform": "Nintendo",
+        "cikis_yili": 2020,
+        "tur": "Yaşam Simülasyonu",
+        "yapimci": "Nintendo",
+        "emojiler": ["🏝️", "🐟", "💰", "🐾"]
+    },
+    {
+        "id": "oyun_1010",
+        "oyun_adi": "Hollow Knight",
+        "kotu_ozet": "Konuşmayan minik bir böcek, çivisiyle karanlık tünellerde kaybolup dururken haritacının mırıltısını bulmaya çalışıyor.",
+        "platform": "Steam",
+        "cikis_yili": 2017,
+        "tur": "Metroidvania / Aksiyon",
+        "yapimci": "Team Cherry",
+        "emojiler": ["🌑", "👑", "⚔️", "🐜"]
+    },
+    {
+        "id": "oyun_1011",
+        "oyun_adi": "Halo Infinite",
+        "kotu_ozet": "Kaskını asla çıkarmayan yeşil zırhlı dev bir asker, uzaydaki dev halkanın üstünde kanca atıp uzaylı kovalıyor.",
+        "platform": "Xbox",
+        "cikis_yili": 2021,
+        "tur": "FPS / Bilim Kurgu",
+        "yapimci": "343 Industries",
+        "emojiler": ["👽", "🚀", "🔫", "💍"]
+    },
+    {
+        "id": "oyun_1012",
+        "oyun_adi": "Forza Horizon 5",
+        "kotu_ozet": "Milyonluk spor arabalarla Meksika çöllerindeki kaktüsleri ezerek açık hava müzik festivaline yetişmeye çalışıyorsun.",
+        "platform": "Xbox",
+        "cikis_yili": 2021,
+        "tur": "Yarış / Açık Dünya",
+        "yapimci": "Playground Games",
+        "emojiler": ["🌵", "🎵", "🏁", "🚗"]
+    },
+    {
+        "id": "oyun_1013",
+        "oyun_adi": "The Last of Us",
+        "kotu_ozet": "Kafası mantara dönmüş insanlardan tuğla fırlatarak kaçıyor ve her nehir geçişinde yüzme bilmeyen çocuk için tahta palet arıyorsun.",
+        "platform": "PlayStation",
+        "cikis_yili": 2013,
+        "tur": "Aksiyon / Hayatta Kalma",
+        "yapimci": "Naughty Dog",
+        "emojiler": ["🎒", "🔦", "🎸", "🍄"]
+    },
+    {
+        "id": "oyun_1014",
+        "oyun_adi": "Marvel's Spider-Man",
+        "kotu_ozet": "Kirasını ödeyemeyen bir genç, tayt giyip gökdelenlerden sallanarak New York'taki güvercinleri yakalıyor.",
+        "platform": "PlayStation",
+        "cikis_yili": 2018,
+        "tur": "Aksiyon / Macera",
+        "yapimci": "Insomniac Games",
+        "emojiler": ["🏙️", "🗽", "🕸️", "🕷️"]
+    },
+    {
+        "id": "oyun_1015",
+        "oyun_adi": "Rocket League",
+        "kotu_ozet": "Roket takılmış arabalarla dev bir topu kaleye sokmaya çalışırken havada takla atıp topu ıskalıyorsun.",
+        "platform": "Epic",
+        "cikis_yili": 2015,
+        "tur": "Spor / Yarış",
+        "yapimci": "Psyonix",
+        "emojiler": ["⚽", "🏆", "🚗", "🚀"]
+    },
+    {
+        "id": "oyun_1016",
+        "oyun_adi": "Fall Guys",
+        "kotu_ozet": "Kostümlü 60 sakar jelibon, dev pervanelerden düşmeden bitiş çizgisine yuvarlanmaya çalışıyor.",
+        "platform": "Epic",
+        "cikis_yili": 2020,
+        "tur": "Parti / Battle Royale",
+        "yapimci": "Mediatonic",
+        "emojiler": ["🏃", "💥", "👑", "🍬"]
+    },
+    {
+        "id": "oyun_1017",
+        "oyun_adi": "Clash Royale",
+        "kotu_ozet": "İki köprüden aşağıya devler, iskeletler ve domuz binicileri fırlatıp rakibin kulelerini 3 dakikada yıkmaya çalışıyorsun.",
+        "platform": "Mobil",
+        "cikis_yili": 2016,
+        "tur": "Strateji / Kart",
+        "yapimci": "Supercell",
+        "emojiler": ["🃏", "⚔️", "🏰", "👑"]
+    },
+    {
+        "id": "oyun_1018",
+        "oyun_adi": "Subway Surfers",
+        "kotu_ozet": "Trenlere sprey boya sıktığın için seni köpeğiyle kovalayan bekçiden kaçarken ömür boyu altın topluyorsun.",
+        "platform": "Mobil",
+        "cikis_yili": 2012,
+        "tur": "Sonsuz Koşu",
+        "yapimci": "SYBO Games",
+        "emojiler": ["👟", "👮", "🎨", "🚆"]
+    },
+    {
+        "id": "oyun_1019",
+        "oyun_adi": "Life is Strange",
+        "kotu_ozet": "Zamanı geri sarabilen fotoğrafçılık öğrencisi, en yakın arkadaşını dakikada üç kez ölümden kurtarmaya çalışırken kasabaya hortum çağırıyor.",
+        "platform": "Steam",
+        "cikis_yili": 2015,
+        "tur": "Macera / İnteraktif Hikâye",
+        "yapimci": "Dontnod Entertainment",
+        "emojiler": ["🦋", "📷", "⏪", "🌪️"]
+    },
+    {
+        "id": "oyun_1020",
+        "oyun_adi": "TOEM",
+        "kotu_ozet": "Büyükannenin tavsiyesiyle eline fotoğraf makinesi alıp siyah-beyaz dünyadaki tuhaf hayvanların ve hayaletlerin vesikalığını çekerek dağa çıkıyorsun.",
+        "platform": "Steam",
+        "cikis_yili": 2021,
+        "tur": "Bulmaca / Fotoğrafçılık",
+        "yapimci": "Something We Made",
+        "emojiler": ["📷", "🏔️", "👻", "🚌"]
+    },
+    {
+        "id": "oyun_1021",
+        "oyun_adi": "Mario Kart 8 Deluxe",
+        "kotu_ozet": "Üç tur boyunca birinci giderken bitiş çizgisinden bir metre önce gökten inen mavi bir kaplumbağa kabuğuyla arkadaşlıklarını bitiriyorsun.",
+        "platform": "Nintendo",
+        "cikis_yili": 2017,
+        "tur": "Yarış / Parti",
+        "yapimci": "Nintendo",
+        "emojiler": ["🏎️", "🍌", "🐢", "🏁"]
+    },
+    {
+        "id": "oyun_1022",
+        "oyun_adi": "Luigi's Mansion 3",
+        "kotu_ozet": "Ödü kopan yeşil şapkalı kardeş, tatil diye geldiği perili otelde elektrikli süpürgeyle hayalet çekip abisini tablodan kurtarıyor.",
+        "platform": "Nintendo",
+        "cikis_yili": 2019,
+        "tur": "Aksiyon / Macera",
+        "yapimci": "Next Level Games",
+        "emojiler": ["🔦", "👻", "🏨", "🧹"]
+    },
+    {
+        "id": "oyun_1023",
+        "oyun_adi": "Stray",
+        "kotu_ozet": "Turuncu bir sokak kedisi olarak siberpunk bir yeraltı şehrinde halıları tırmalıyor, boya kutularını deviriyor ve robotlara yol gösteriyorsun.",
+        "platform": "PlayStation",
+        "cikis_yili": 2022,
+        "tur": "Macera / Bulmaca",
+        "yapimci": "BlueTwelve Studio",
+        "emojiler": ["🐈", "🤖", "🌆", "🎒"]
+    },
+    {
+        "id": "oyun_1024",
+        "oyun_adi": "Ghost of Tsushima",
+        "kotu_ozet": "Adanı istiladan kurtarman gerekirken tilkileri sevip kaplıcalarda şiir yazıyor, rüzgârın yönüne bakıp kılıç sallıyorsun.",
+        "platform": "PlayStation",
+        "cikis_yili": 2020,
+        "tur": "Aksiyon / Açık Dünya",
+        "yapimci": "Sucker Punch Productions",
+        "emojiler": ["🦊", "🌸", "⚔️", "🍃"]
+    },
+    {
+        "id": "oyun_1025",
+        "oyun_adi": "Sea of Thieves",
+        "kotu_ozet": "Arkadaşlarınla hazine aramak yerine gemide akordeon çalıp birbirinizi topa koyarak adalara fırlatıyor, sonunda gemiyi batırıyorsun.",
+        "platform": "Xbox",
+        "cikis_yili": 2018,
+        "tur": "Aksiyon / Macera",
+        "yapimci": "Rare",
+        "emojiler": ["⚓", "⛵", "🗺️", "💰"]
+    },
+    {
+        "id": "oyun_1026",
+        "oyun_adi": "Cuphead",
+        "kotu_ozet": "Şeytana borçlanan iki fincan kafa, eski çizgi film gibi görünen ama sinir krizi geçirten dev havuçlara parmaklarıyla ateş ediyor.",
+        "platform": "Xbox",
+        "cikis_yili": 2017,
+        "tur": "Platform / Aksiyon",
+        "yapimci": "Studio MDHR",
+        "emojiler": ["☕", "😈", "🎲", "💥"]
+    },
+    {
+        "id": "oyun_1027",
+        "oyun_adi": "Grand Theft Auto V",
+        "kotu_ozet": "Üç suçlu devasa soygunlar planlarken sen trafik ışıklarında durup golf oynuyor ya da dağdan bisikletle atlıyorsun.",
+        "platform": "Epic",
+        "cikis_yili": 2013,
+        "tur": "Aksiyon / Açık Dünya",
+        "yapimci": "Rockstar North",
+        "emojiler": ["💰", "🚗", "🚁", "🌴"]
+    },
+    {
+        "id": "oyun_1028",
+        "oyun_adi": "Alan Wake 2",
+        "kotu_ozet": "Kendi yazdığı korku romanının içinde mahsur kalan bir yazar, el feneri ve pil stoklayarak karanlık gölgelere karşı hayatta kalmaya çalışıyor.",
+        "platform": "Epic",
+        "cikis_yili": 2023,
+        "tur": "Hayatta Kalma / Korku",
+        "yapimci": "Remedy Entertainment",
+        "emojiler": ["🔦", "📖", "🌲", "🌀"]
+    },
+    {
+        "id": "oyun_1029",
+        "oyun_adi": "Brawl Stars",
+        "kotu_ozet": "Çalıların içine saklanıp 3 dakika boyunca mor elmas kovalıyor, kaktüslerin ve korsanların arasında yıldız oyuncu olmaya çalışıyorsun.",
+        "platform": "Mobil",
+        "cikis_yili": 2018,
+        "tur": "Aksiyon / MOBA",
+        "yapimci": "Supercell",
+        "emojiler": ["💎", "🌵", "⭐", "💥"]
+    },
+    {
+        "id": "oyun_1030",
+        "oyun_adi": "Plants vs. Zombies",
+        "kotu_ozet": "Kafasında kova taşıyan zombileri evinden uzak tutmak için ön bahçene agresif bezelyeler ve patlayan kirazlar dikiyorsun.",
+        "platform": "Mobil",
+        "cikis_yili": 2009,
+        "tur": "Kule Savunma / Strateji",
+        "yapimci": "PopCap Games",
+        "emojiler": ["🌻", "🧟", "🍒", "🏠"]
+    }
+]
